@@ -1,0 +1,8 @@
+{
+  "name": "MedVision AI - Advanced Diagnostic Suite",
+  "description": "A world-class medical imaging analysis platform utilizing Gemini's multimodal capabilities to provide rapid, high-accuracy diagnostic insights from X-rays, MRIs, and CT scans.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
